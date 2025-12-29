@@ -1,0 +1,24 @@
+.main-news {
+    background-color: coral;
+    min-height: 250px;
+}
+
+.banner {
+    background-color: #ffc107;
+    min-height: 150px;
+}
+
+.sidebar {
+    background-color: #6c757d;
+    min-height: 200px;
+}
+
+.post {
+    background-color: #f8f9fa;
+    border: 1px dashed #adb5bd;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:black;
+}
